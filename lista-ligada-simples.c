@@ -2,6 +2,7 @@
 #include <stdlib.h> // Memória e etc
 #include <string.h> // Manipulação de strings
 
+// enum para operações da lista
 enum OPERACOES {
     EXIBIR = 1,
     INSERIR,
