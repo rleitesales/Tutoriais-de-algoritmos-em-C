@@ -1,5 +1,5 @@
-#include <stdio.h>
-#include <string.h>
+#include <stdio.h> // Biblioteca para Entrada e Saída de informações (printf, scanf...)
+#include <string.h> // Biblioteca para manipulação de strings
 
 int main() {
     // =========================================================================
